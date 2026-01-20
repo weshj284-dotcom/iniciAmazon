@@ -1,0 +1,17 @@
+HTTrack3.49-2+htsswf+htsjava launched on Sat, 17 Jan 2026 23:21:01 at https://iniciamazon.com.br/ia-f01-vsl-fb-nath-v2/#cta +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "pt_BR, en, *" https://iniciamazon.com.br/ia-f01-vsl-fb-nath-v2/#cta -O1 "C:\Users\Pichau\Downloads\Amazon Oferta\iniciAmazon" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+23:21:31	Error: 	"Unable to get server's address: unknown error" (-5) after 2 retries at link primary/robots.txt (from primary/primary)
+23:21:31	Warning: 	Retry after error -5 (Unable to get server's address: Este host não é conhecido. ) at link primary/cta (from primary/primary)
+23:21:33	Error: 	"Forbidden" (403) at link https://scripts.converteai.net/v1/smartplayer.min.js (from https://iniciamazon.com.br/ia-f01-vsl-fb-nath-v2/)
+23:21:33	Error: 	"Bad Request" (400) at link https://www.googletagmanager.com/gtm.js?id= (from https://iniciamazon.com.br/ia-f01-vsl-fb-nath-v2/)
+23:21:33	Warning: 	Retry after error -5 (Unable to get server's address: unknown error) at link primary/cta (from primary/primary)
+23:21:36	Error: 	"Unable to get server's address: unknown error" (-5) after 2 retries at link primary/cta (from primary/primary)
+
+HTTrack Website Copier/3.49-2 mirror complete in 35 seconds : 40 links scanned, 33 files written (2461519 bytes overall) [1338827 bytes received at 38252 bytes/sec], 1551351 bytes transferred using HTTP compression in 24 files, ratio 25%, 3.2 requests per connection
+(4 errors, 2 warnings, 0 messages)
